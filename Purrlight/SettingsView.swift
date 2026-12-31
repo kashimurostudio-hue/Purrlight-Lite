@@ -251,7 +251,7 @@ struct SettingsView: View {
                     Text(verbatim: L10n.format("Version %@ · Build %@", Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "—", Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "—")).settingsFootnote()
                     Button("Quick Start", action: openQuickStart)
                     Link("kashimuro.com", destination: URL(string: "https://kashimuro.com/")!)
-                    Link("Kashimuro Studio · Telegram", destination: URL(string: "https://t.me/kashimuro_studio_chat")!)
+                    Link(language == "ru" ? "Новости в Telegram" : "Telegram channel", destination: URL(string: "https://t.me/kashimuro_studio")!)
                     Link("Support", destination: URL(string: "https://kashimuro.com/support/?product=purrlight")!)
                     Link("support@kashimuro.com", destination: URL(string: "mailto:support@kashimuro.com?subject=Purrlight%20support")!)
                     Link("Privacy Policy", destination: URL(string: "https://purrlight.pages.dev/\(language == "ru" ? "ru/" : "")privacy/")!)
