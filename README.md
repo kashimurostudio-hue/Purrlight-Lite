@@ -1,6 +1,6 @@
 # Purrlight Lite
 
-[Скачать для macOS](https://kashimuro.com/purrlight/) · [Новости и обсуждение](https://t.me/kashimuro_studio_chat) · [Поддержка](https://kashimuro.com/support/?product=purrlight)
+[Скачать для macOS](https://kashimuro.com/purrlight/) · [Новости студии в Telegram](https://t.me/kashimuro_studio) · [Поддержка](https://kashimuro.com/support/?product=purrlight)
 
 Бесплатная утилита для Mac с Apple Silicon и macOS 14 или новее. Нажмите на кота в строке меню, чтобы изменить яркость экрана, запустить таймер «Не спать» или открыть временную полку для файлов.
 

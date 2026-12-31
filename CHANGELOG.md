@@ -1,3 +1,12 @@
+# Purrlight Lite 1.0 (30)
+
+- В настройках на вкладке «О приложении» появилась ссылка «Новости в Telegram». Она открывает официальный канал [Kashimuro Studio](https://t.me/kashimuro_studio).
+- В английском интерфейсе ссылка называется «Telegram channel».
+
+SHA-256 архива Purrlight-1.0-30.zip
+
+`0af369ca7e6f9fb5533a61a45a10aadf5cc10ccd517b9e0527f7a746b6141e66`
+
 # Purrlight Lite 1.0 (29)
 
 - Яркость, таймер активности и полка для файлов в строке меню macOS.
